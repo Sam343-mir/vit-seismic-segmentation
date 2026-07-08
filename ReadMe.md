@@ -141,8 +141,6 @@ which loads a trained model and visualizes
 
 After training, predictions can be visualized directly inside `demo.ipynb`.
 
-*(Add a screenshot here later inside assets/ and reference it below.)*
-
 ```markdown
 ![Predictions](assets/prediction_example.jpg)
 ```
