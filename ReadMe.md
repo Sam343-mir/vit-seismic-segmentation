@@ -159,6 +159,54 @@ This repository serves as a reference implementation for transformer-based seman
 
 ---
 
+---
+
+## Acknowledgements
+
+This project builds upon prior work from the geophysics and computer vision communities.
+
+- **F3 Netherlands Offshore Dataset**
+
+  The seismic data used in this project originates from the publicly available F3 Block dataset introduced by:
+
+  > Alaudah, Y., Michałowicz, M., Alfarraj, M., & AlRegib, G.
+  > *A machine-learning benchmark for facies classification.*
+  > Interpretation, 7(3), SE175–SE187, 2019.
+
+- **Vision Transformer**
+
+  The model implementation is inspired by the Vision Transformer introduced in:
+
+  > Dosovitskiy, A., Beyer, L., Kolesnikov, A., et al.
+  > *An Image is Worth 16×16 Words: Transformers for Image Recognition at Scale.*
+  > ICLR 2021.
+
+---
+
+## References
+
+```bibtex
+@article{alaudah2019benchmark,
+  title={A Machine Learning Benchmark for Facies Classification},
+  author={Alaudah, Yazeed and Michałowicz, Maciej and Alfarraj, Motaz and AlRegib, Ghassan},
+  journal={Interpretation},
+  volume={7},
+  number={3},
+  pages={SE175--SE187},
+  year={2019},
+  publisher={Society of Exploration Geophysicists}
+}
+```
+
+```bibtex
+@inproceedings{dosovitskiy2021vit,
+  title={An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale},
+  author={Dosovitskiy, Alexey and Beyer, Lucas and Kolesnikov, Alexander and others},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2021}
+}
+```
+
 ## License
 
 MIT License
